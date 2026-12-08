@@ -3,7 +3,7 @@
 </p>
 
 <h1 align="center">Özgün Ozan Nacitarhan</h1>
-<p align="center"><b>Quantum physics · AI experiments · Software engineering · Robotics</b></p>
+<p align="center"><b>Quantum physics · AI experiments · Software engineering · Robotics · FRC</b></p>
 <p align="center"><a href="https://www.linkedin.com/in/oozann/">LinkedIn</a> · <a href="https://doi.org/10.1109/EMBC48229.2022.9871174">PySio publication</a></p>
 
 I like problems where physics meets code: making a model visible, turning an algorithm into a useful tool, or connecting software to a robot.
@@ -14,7 +14,7 @@ My academic background spans **Computer Engineering and Physics at Koç Universi
 
 - **Quantum research:** work with groups in Munich and Berlin, including Max Planck Institute of Quantum Optics and Humboldt University of Berlin, including Bohmian trajectories, a BB84 quantum-key-distribution setup, and optical characterization of quantum emitters.
 - **Software engineering:** experience at IBM and Siemens, alongside teaching-assistant work in Python and Java at Koç University.
-- **Robotics & teaching:** mentoring Inanç Mechatronics / FRC Team 4191, FIRST volunteering, and teaching Python and robotics.
+- **Robotics & teaching:** Lead Mentor for Inanç Mechatronics (IMC) / FRC Team 4191, FIRST volunteering, and teaching Python and robotics.
 - **AI interests:** automatic differentiation, learning algorithms, information retrieval, and quantum-inspired feature maps.
 
 ### Languages & tools
